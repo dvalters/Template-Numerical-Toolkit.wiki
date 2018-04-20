@@ -1,8 +1,3 @@
-Welcome to the Template-Numerical-Toolkit wiki!
-
-## Usage
-
-
 ### Creating arrays and accessing elements
 
 
